@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cakes & Crumbs — Handcrafted Custom Cakes</title>
+  <link rel="stylesheet" href="index.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Cakes <span class="amp">&</span> Crumbs</div>
+  <ul class="tabs">
+    <li><a href="#about">About Us</a></li>
+    <li><a href="customise.html">Customise</a></li>
+    <li><a href="#faqs">FAQs</a></li>
+    <li><a href="#contact">Contact Us</a></li>
+  </ul>
+  <a href="customise.html" class="nav-order-btn">Order Now 🎂</a>
+</nav>
+
+<!-- HERO -->
+<section id="title">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <div class="hero-inner">
+    <span class="hero-badge">✨ Handcrafted with Love</span>
+    <h1 class="hero-title">
+      <span class="c1">Cakes</span>
+      <span class="amp-big"> &amp; </span>
+      <span class="c2">Crumbs</span>
+    </h1>
+    <p class="hero-sub">Your cake. Your canvas. Your celebration.</p>
+    <div class="hero-btns">
+      <a href="customise.html" class="custom-btn">🎨 Start Customising</a>
+      <a href="#deals" class="outline-btn">See Hot Deals</a>
+    </div>
+    <div class="hero-tags">
+      <span class="htag">🍓 Strawberry</span>
+      <span class="htag">🍫 Chocolate</span>
+      <span class="htag">🥭 Mango</span>
+      <span class="htag">❤️ Red Velvet</span>
+      <span class="htag">🫐 Blueberry</span>
+      <span class="htag">🌿 Pista</span>
+    </div>
+  </div>
+</section>
+
+<!-- WAVE -->
+<div class="wave">
+  <svg viewBox="0 0 1440 70" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,40 C360,80 1080,0 1440,40 L1440,70 L0,70 Z" fill="#fff5fa"/>
+  </svg>
+</div>
+
+<!-- HOT DEALS -->
+<section id="deals">
+  <div class="section-header">
+    <span class="section-tag" style="background:var(--yellow);color:var(--dark)">🔥 Limited Time</span>
+    <h2 class="section-title">Hot Deals</h2>
+    <div class="section-line" style="background:linear-gradient(135deg,var(--pink),var(--peach))"></div>
+  </div>
+
+  <div class="deals-grid">
+
+    <div class="deal-card deal-rose">
+      <div class="deal-img-area">
+        <div class="deal-emoji">🎂</div>
+        <span class="deal-badge">20% OFF</span>
+      </div>
+      <div class="deal-body">
+        <h3>Dreamy Strawberry Bliss</h3>
+        <p>Heart-shaped · Strawberry · Vanilla Frosting · Flowers</p>
+        <div class="deal-price">
+          <span class="now">₹1,199</span>
+          <span class="old">₹1,499</span>
+        </div>
+        <a href="customise.html" class="deal-btn">Order This</a>
+      </div>
+    </div>
+
+    <div class="deal-card deal-lav">
+      <div class="deal-img-area">
+        <div class="deal-emoji">🎂</div>
+        <span class="deal-badge">25% OFF</span>
+      </div>
+      <div class="deal-body">
+        <h3>Velvet Romance</h3>
+        <p>Round · Red Velvet · Pista Frosting · Gold Leaf</p>
+        <div class="deal-price">
+          <span class="now">₹1,349</span>
+          <span class="old">₹1,799</span>
+        </div>
+        <a href="customise.html" class="deal-btn">Order This</a>
+      </div>
+    </div>
+
+    <div class="deal-card deal-mint">
+      <div class="deal-img-area">
+        <div class="deal-emoji">🍫</div>
+        <span class="deal-badge">15% OFF</span>
+      </div>
+      <div class="deal-body">
+        <h3>Dark Choco Dream</h3>
+        <p>Square · Dark Chocolate · Dark Frosting · Choco Chips</p>
+        <div class="deal-price">
+          <span class="now">₹1,099</span>
+          <span class="old">₹1,299</span>
+        </div>
+        <a href="customise.html" class="deal-btn">Order This</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WAVE 2 -->
+<div class="wave">
+  <svg viewBox="0 0 1440 70" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,20 C400,65 1000,0 1440,35 L1440,70 L0,70 Z" fill="var(--cream)"/>
+  </svg>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-header">
+    <span class="section-tag">Our Story</span>
+    <h2 class="section-title">A Little Bit About Us</h2>
+    <div class="section-line" style="background:linear-gradient(135deg,var(--pink),var(--peach))"></div>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-img-wrap">
+      <img class="about-img" src="abt-img.jpeg" alt="Our Bakery" onerror="this.style.background='linear-gradient(135deg,#fde8ee,#d4bfee)';this.removeAttribute('src')">
+      <div class="about-float-card">
+        <div class="afc-num">500+</div>
+        <div class="afc-label">Cakes Baked</div>
+      </div>
+    </div>
+    <div class="about-text">
+      <p>Welcome to <strong>Cakes & Crumbs</strong> — where every celebration deserves a cake as unique as the person being celebrated!</p>
+      <p>Founded with a passion for baking and a love for creativity, our bakery has been spreading sweetness since 2018, crafting hundreds of showstopping custom cakes.</p>
+      <p>Our master bakers bring years of culinary artistry to every creation, ensuring each slice is as beautiful to look at as it is to eat.</p>
+      <p>Use our easy Customise tool to pick your base, flavour, frosting, and toppings — we'll handle the rest with a sprinkle of magic.</p>
+      <div class="pills">
+        <span class="pill pink">500+ Cakes Baked</span>
+        <span class="pill mint">Fresh Ingredients</span>
+        <span class="pill purple">City Delivery</span>
+        <span class="pill yellow">4.9 ★ Rating</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="reviews-section">
+  <div class="section-header">
+    <span class="section-tag" style="background:var(--mint);color:white">💬 Happy Customers</span>
+    <h2 class="section-title">What People Say</h2>
+    <div class="section-line" style="background:linear-gradient(135deg,var(--mint),var(--lavender))"></div>
+  </div>
+
+  <div class="reviews-grid">
+
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"The heart-shaped red velvet was absolutely gorgeous! Everyone at the party couldn't stop complimenting it. Will definitely order again!"</p>
+      <div class="reviewer">
+        <div class="avatar" style="background:linear-gradient(135deg,var(--pink),var(--peach))">P</div>
+        <div>
+          <strong>Priya Sharma</strong>
+          <span>Delhi</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card review-featured">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"Ordered a number cake with mango flavour and gold leaf — total showstopper. Tasted even better than it looked. 10/10!"</p>
+      <div class="reviewer">
+        <div class="avatar" style="background:linear-gradient(135deg,var(--yellow),var(--peach))">A</div>
+        <div>
+          <strong>Arjun Mehra</strong>
+          <span>Mumbai</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card">
+      <div class="stars">★★★★☆</div>
+      <p class="review-text">"Butterscotch frosting on black forest — unique combo that totally worked. Packaging was perfect and delivery was on time!"</p>
+      <div class="reviewer">
+        <div class="avatar" style="background:linear-gradient(135deg,var(--mint),#4DB6AC)">R</div>
+        <div>
+          <strong>Ritu Bhandari</strong>
+          <span>Chandigarh</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WAVE 3 -->
+<div class="wave" style="background:#fff5fa">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,30 C480,60 960,0 1440,30 L1440,60 L0,60 Z" fill="#f8f4ff"/>
+  </svg>
+</div>
+
+<!-- FAQS -->
+<section id="faqs">
+  <div class="section-header">
+    <span class="section-tag" style="background:var(--lavender);color:white">Got Questions?</span>
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="section-line" style="background:linear-gradient(135deg,var(--lavender),var(--pink))"></div>
+  </div>
+
+  <div class="faq-list">
+
+    <div class="faq-item">
+      <input type="checkbox" class="faq-check" id="faq1">
+      <label class="faq-label" for="faq1">
+        How far in advance should I place my order?
+        <div class="faq-icon">+</div>
+      </label>
+      <div class="faq-body">We recommend placing your order at least <strong>48–72 hours</strong> in advance. For elaborate multi-tier cakes, please give us <strong>5–7 days</strong> notice.</div>
+    </div>
+
+    <div class="faq-item">
+      <input type="checkbox" class="faq-check" id="faq2">
+      <label class="faq-label" for="faq2">
+        Do you offer eggless or vegan options?
+        <div class="faq-icon">+</div>
+      </label>
+      <div class="faq-body">Yes! We offer fully <strong>eggless</strong> versions of all cakes at no extra charge. Vegan options are available for select flavours.</div>
+    </div>
+
+    <div class="faq-item">
+      <input type="checkbox" class="faq-check" id="faq3">
+      <label class="faq-label" for="faq3">
+        What are your delivery areas and charges?
+        <div class="faq-icon">+</div>
+      </label>
+      <div class="faq-body">Delivery charges start at ₹49. Orders above ₹1,500 get <strong>free delivery</strong> within 10 km.</div>
+    </div>
+
+    <div class="faq-item">
+      <input type="checkbox" class="faq-check" id="faq4">
+      <label class="faq-label" for="faq4">
+        Can I share a reference photo?
+        <div class="faq-icon">+</div>
+      </label>
+      <div class="faq-body">Absolutely! After placing your order, <strong>WhatsApp us reference images</strong> and our cake artists will bring your vision to life.</div>
+    </div>
+
+    <div class="faq-item">
+      <input type="checkbox" class="faq-check" id="faq5">
+      <label class="faq-label" for="faq5">
+        What is your cancellation and refund policy?
+        <div class="faq-icon">+</div>
+      </label>
+      <div class="faq-body">Cancellations <strong>48+ hours</strong> before delivery: full refund. Within 24–48 hours: 50% refund. Same-day: no refund.</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo-footer">Cakes <span style="-webkit-text-fill-color:var(--yellow)">&</span> Crumbs</span>
+      <p>Where every occasion gets the sweetness it deserves. Handcrafted cakes made with love and fresh ingredients.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="customise.html">Customise</a></li>
+        <li><a href="#faqs">FAQs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Flavours</h4>
+      <ul>
+        <li><a href="#">Chocolate</a></li>
+        <li><a href="#">Strawberry</a></li>
+        <li><a href="#">Red Velvet</a></li>
+        <li><a href="#">Mango</a></li>
+        <li><a href="#">Blueberry</a></li>
+      </ul>
+    </div>
+    <div class="footer-col contact-info">
+      <h4>Contact Us</h4>
+      <p>📍 12, Baker Street, City Centre</p>
+      <p>📞 +91 98765 43210</p>
+      <p>✉️ hello@cakesandcrumbs.in</p>
+      <p>🕐 Mon–Sun: 9am – 9pm</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>©️ 2025 Cakes & Crumbs. Made with 🩷 All Rights Reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html> <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customise Your Cake – Cakes & Crumbs</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Cakes <span class="amp">&</span> Crumbs</div>
+  <ul class="tabs">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="index.html#about">About Us</a></li>
+    <li><a href="index.html#faqs">FAQs</a></li>
+    <li><a href="index.html#contact">Contact Us</a></li>
+  </ul>
+  <a href="index.html#contact" class="nav-order-btn">Place Order</a>
+</nav>
+
+<!-- CUSTOMISE HERO -->
+<section id="customise-hero">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="hero-inner" style="padding-top:0">
+    <span class="hero-badge">🎨 Design Your Dream</span>
+    <h1 class="hero-title" style="font-size:clamp(2.8rem,8vw,7rem)">
+      <span class="c1">Customise</span>
+      <span class="amp-big"> Your </span>
+      <span class="c2">Cake</span>
+    </h1>
+    <p class="hero-sub">Pick every detail — we'll bake the magic ✨</p>
+  </div>
+</section>
+
+<!-- WAVE -->
+<div class="wave">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,30 C360,65 1080,0 1440,40 L1440,60 L0,60 Z" fill="var(--cream)"/>
+  </svg>
+</div>
+
+<!-- CUSTOMISE SECTION -->
+<section id="customise">
+
+  <div class="section-header">
+    <span class="section-tag" style="background:var(--mint);color:white">Step by Step</span>
+    <h2 class="section-title">Design Your Perfect Cake</h2>
+    <div class="section-line" style="background:linear-gradient(135deg,var(--mint),var(--lavender))"></div>
+  </div>
+
+  <div class="custom-wrap">
+
+    <!-- STEP 1: BASE -->
+    <div class="step-label">
+      <div class="step-num" style="background:linear-gradient(135deg,var(--pink),var(--peach))">1</div>
+      <div class="step-name">Choose Your Base</div>
+    </div>
+
+    <div class="grid grid-3">
+
+      <label class="item-card">
+        <input type="radio" name="base">
+        <div class="img-box">
+          <img src="round cake base.jpeg" alt="Round Cake" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#fde8ee,#f4b8c1)\'>⭕</div>'">
+        </div>
+        <div class="item-info">
+          <div class="item-name">Round Cake</div>
+          <div class="item-price">₹ 499</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="base">
+        <div class="img-box">
+          <img src="sqr-base.jpeg" alt="Square Cake" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#d4bfee,#b8d8ee)\'>⬛</div>'">
+        </div>
+        <div class="item-info">
+          <div class="item-name">Square Cake</div>
+          <div class="item-price">₹ 549</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="base">
+        <div class="img-box">
+          <img src="heart.jpeg" alt="Heart Cake" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#f4b8c1,#fad4b8)\'>❤️</div>'">
+        </div>
+        <div class="item-info">
+          <div class="item-name">Heart Cake</div>
+          <div class="item-price">₹ 599</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="base">
+        <div class="img-box">
+          <img src="number.jpeg" alt="Number Cake" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#b8e8d4,#b8d8ee)\'>🔢</div>'">
+        </div>
+        <div class="item-info">
+          <div class="item-name">Number Cake</div>
+          <div class="item-price">₹ 699</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="base">
+        <div class="img-box">
+          <img src="letter.jpeg" alt="Alphabet Cake" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#fdf0c2,#fad4b8)\'>🔤</div>'">
+        </div>
+        <div class="item-info">
+          <div class="item-name">Alphabet Cake</div>
+          <div class="item-price">₹ 649</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="base">
+        <div class="img-box">
+          <img src="crown.jpeg" alt="Crown Cake" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#fdf0c2,#FFD93D)\'>👑</div>'">
+        </div>
+        <div class="item-info">
+          <div class="item-name">Crown Cake</div>
+          <div class="item-price">₹ 799</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+    </div>
+
+    <!-- STEP 2: FLAVOUR -->
+    <div class="step-label">
+      <div class="step-num" style="background:linear-gradient(135deg,#FF6B6B,#FFD93D)">2</div>
+      <div class="step-name">Pick Your Flavour</div>
+    </div>
+
+    <div class="grid grid-4">
+
+      <label class="item-card">
+        <input type="radio" name="flavour">
+        <div class="swatch" style="background:linear-gradient(135deg,#3D1C02,#7B3F00)">🍫</div>
+        <div class="item-info">
+          <div class="item-name">Chocolate</div>
+          <div class="item-price">₹ 150</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="flavour">
+        <div class="swatch" style="background:linear-gradient(135deg,#FF6B9D,#FF8FAB)">🍓</div>
+        <div class="item-info">
+          <div class="item-name">Strawberry</div>
+          <div class="item-price">₹ 160</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="flavour">
+        <div class="swatch" style="background:linear-gradient(135deg,#B71C1C,#E53935)">❤️</div>
+        <div class="item-info">
+          <div class="item-name">Red Velvet</div>
+          <div class="item-price">₹ 180</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="flavour">
+        <div class="swatch" style="background:linear-gradient(135deg,#FF8F00,#FFD600)">🥭</div>
+        <div class="item-info">
+          <div class="item-name">Mango</div>
+          <div class="item-price">₹ 165</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="flavour">
+        <div class="swatch" style="background:linear-gradient(135deg,#1A237E,#5C6BC0)">🫐</div>
+        <div class="item-info">
+          <div class="item-name">Blueberry</div>
+          <div class="item-price">₹ 170</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="flavour">
+        <div class="swatch" style="background:linear-gradient(135deg,#1a0a00,#3D1C02)">🍩</div>
+        <div class="item-info">
+          <div class="item-name">Dark Chocolate</div>
+          <div class="item-price">₹ 190</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="flavour">
+        <div class="swatch" style="background:linear-gradient(135deg,#D4A017,#F5DEB3)">🍮</div>
+        <div class="item-info">
+          <div class="item-name">Butterscotch</div>
+          <div class="item-price">₹ 155</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="flavour">
+        <div class="swatch" style="background:linear-gradient(135deg,#1b0000,#8B0000)">🌲</div>
+        <div class="item-info">
+          <div class="item-name">Black Forest</div>
+          <div class="item-price">₹ 185</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+    </div>
+
+    <!-- STEP 3: FROSTING -->
+    <div class="step-label">
+      <div class="step-num" style="background:linear-gradient(135deg,var(--lavender),#9C27B0)">3</div>
+      <div class="step-name">Choose Your Frosting</div>
+    </div>
+
+    <div class="grid grid-4">
+
+      <label class="item-card">
+        <input type="radio" name="frosting">
+        <div class="img-box">
+          <img src="choco-frosting.jpg" alt="Chocolate" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#3D1C02,#7B3F00)\'>🍫</div>'">
+        </div>
+        <div class="item-info">
+          <div class="item-name">Chocolate</div>
+          <div class="item-price">₹ 120</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="frosting">
+        <div class="img-box">
+          <img src="whipped cream.jpg" alt="Vanilla" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#FFF8DC,#F5DEB3)\'>🤍</div>'">
+        </div>
+        <div class="item-info">
+          <div class="item-name">Vanilla</div>
+          <div class="item-price">₹ 90</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="frosting">
+        <div class="img-box">
+          <img src="butterscotch.jpg" alt="Butterscotch" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#D4A017,#F5DEB3)\'>🍯</div>'">
+        </div>
+        <div class="item-info">
+          <div class="item-name">Butterscotch</div>
+          <div class="item-price">₹ 100</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="frosting">
+        <div class="img-box">
+          <img src="pista.jpg" alt="Pista" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#c8e6c9,#388E3C)\'>🌿</div>'">
+        </div>
+        <div class="item-info">
+          <div class="item-name">Pista</div>
+          <div class="item-price">₹ 140</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="frosting">
+        <div class="img-box">
+          <img src="dark-choco.jpg" alt="Dark Chocolate" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#1a0a00,#3D1C02)\'>🌑</div>'">
+        </div>
+        <div class="item-info">
+          <div class="item-name">Dark Chocolate</div>
+          <div class="item-price">₹ 130</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="frosting">
+        <div class="img-box">
+          <img src="white choco.jpg" alt="White Chocolate" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#fff,#f5f5f5)\'>⬜</div>'">
+        </div>
+        <div class="item-info">
+          <div class="item-name">White Chocolate</div>
+          <div class="item-price">₹ 130</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="radio" name="frosting">
+        <div class="img-box">
+          <img src="redvelvet-frost.jpg" alt="Red Velvet" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#B71C1C,#FF6B6B)\'>❤️</div>'">
+        </div>
+        <div class="item-info">
+          <div class="item-name">Red Velvet</div>
+          <div class="item-price">₹ 150</div>
+        </div>
+        <div class="check-badge">✓</div>
+      </label>
+
+    </div>
+
+    <!-- STEP 4: TOPPINGS -->
+    <div class="step-label">
+      <div class="step-num" style="background:linear-gradient(135deg,var(--mint),#00897B)">4</div>
+      <div class="step-name">Add Toppings <span style="font-size:1rem;font-weight:600;color:var(--pink)"> — pick as many as you like!</span></div>
+    </div>
+
+    <div class="grid grid-4">
+
+      <label class="item-card">
+        <input type="checkbox" name="topping">
+        <div class="img-box">
+          <img src="sprinkles.jpg" alt="Sprinkles" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#fde8ee,#fdf0c2)\'>🌈</div>'">
+        </div>
+        <div class="item-info"><div class="item-name">Sprinkles</div><div class="item-price">₹ 40</div></div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="checkbox" name="topping">
+        <div class="img-box">
+          <img src="flower topping.jpeg" alt="Flowers" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#fde8ee,#f4b8c1)\'>🌸</div>'">
+        </div>
+        <div class="item-info"><div class="item-name">Flowers</div><div class="item-price">₹ 80</div></div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="checkbox" name="topping">
+        <div class="img-box">
+          <img src="fruits.jpg" alt="Fruits" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#b8e8d4,#fad4b8)\'>🍇</div>'">
+        </div>
+        <div class="item-info"><div class="item-name">Fruits</div><div class="item-price">₹ 100</div></div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="checkbox" name="topping">
+        <div class="img-box">
+          <img src="Gold foil.jpeg" alt="Gold Leaf" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#fdf0c2,#D4A017)\'>✨</div>'">
+        </div>
+        <div class="item-info"><div class="item-name">Gold Leaf</div><div class="item-price">₹ 200</div></div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="checkbox" name="topping">
+        <div class="img-box">
+          <img src="Mixed Berry.jpeg" alt="Mixed Berries" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#d4bfee,#1A237E)\'>🫐</div>'">
+        </div>
+        <div class="item-info"><div class="item-name">Mixed Berries</div><div class="item-price">₹ 120</div></div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="checkbox" name="topping">
+        <div class="img-box">
+          <img src="chocochip.jpeg" alt="Choco Chips" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#3D1C02,#7B3F00)\'>🍫</div>'">
+        </div>
+        <div class="item-info"><div class="item-name">Choco Chips</div><div class="item-price">₹ 60</div></div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="checkbox" name="topping">
+        <div class="img-box">
+          <img src="mintt.jpg" alt="Mint Leaf" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#b8e8d4,#388E3C)\'>🌿</div>'">
+        </div>
+        <div class="item-info"><div class="item-name">Mint Leaf</div><div class="item-price">₹ 30</div></div>
+        <div class="check-badge">✓</div>
+      </label>
+
+      <label class="item-card">
+        <input type="checkbox" name="topping">
+        <div class="img-box">
+          <img src="Macaron Cake .jpeg" alt="Macarons" class="imgss" onerror="this.parentElement.innerHTML='<div class=\'img-fallback\' style=\'background:linear-gradient(135deg,#fde8ee,#d4bfee)\'>🌸</div>'">
+        </div>
+        <div class="item-info"><div class="item-name">Macarons</div><div class="item-price">₹ 180</div></div>
+        <div class="check-badge">✓</div>
+      </label>
+
+    </div>
+
+    <!-- CTA BANNER -->
+    <div class="cta-banner">
+      <div class="cta-inner">
+        <h3>Ready to Order Your Dream Cake? 🎂</h3>
+        <p>Prices shown are add-ons. Final pricing confirmed after order. Please order 48 hrs in advance.</p>
+        <a href="index.html#contact" class="btn-white">Place Your Order →</a>
+      </div>
+    </div>
+
+  </div><!-- end custom-wrap -->
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo-footer">Cakes <span style="-webkit-text-fill-color:var(--yellow)">&</span> Crumbs</span>
+      <p>Where every occasion gets the sweetness it deserves. Handcrafted cakes made with love and fresh ingredients.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html#about">About Us</a></li>
+        <li><a href="customise.html">Customise</a></li>
+        <li><a href="index.html#faqs">FAQs</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Flavours</h4>
+      <ul>
+        <li><a href="#">Chocolate</a></li>
+        <li><a href="#">Strawberry</a></li>
+        <li><a href="#">Red Velvet</a></li>
+        <li><a href="#">Mango</a></li>
+        <li><a href="#">Blueberry</a></li>
+      </ul>
+    </div>
+    <div class="footer-col contact-info">
+      <h4>Contact Us</h4>
+      <p>📍 12, Baker Street, City Centre</p>
+      <p>📞 +91 98765 43210</p>
+      <p>✉️ hello@cakesandcrumbs.in</p>
+      <p>🕐 Mon–Sun: 9am – 9pm</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>©️ 2025 Cakes & Crumbs. Made with 🩷 All Rights Reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html> /* ================================================================
+   style.css — Cakes & Crumbs (Unified)
+   Pure HTML + CSS. No JavaScript.
+================================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Nunito:wght@400;600;700;800;900&display=swap');
+
+/* ----------------------------------------------------------------
+   CSS VARIABLES
+---------------------------------------------------------------- */
